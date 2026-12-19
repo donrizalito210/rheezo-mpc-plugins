@@ -1,6 +1,6 @@
 # Rheezo MPC Plugins
 
-Free MPC plugins by **Rheezo**, a boom bap producer.
+Free MPC plugins by **Rheezo**, a beatmaker — sampling and chopping, creator of MPC plugins.
 
 These plugins are **free closed-source** releases for MPC OS **3.10.1 or later**
 with External Plugin Support enabled. Download them from the
